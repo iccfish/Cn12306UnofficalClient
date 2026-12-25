@@ -2,6 +2,10 @@
 
 **12306非官方客户端** 是由 [**木鱼**](https://blog.fishlee.net/) 开发的基于 .NET 4.5 的全功能、非官方客户端。  
 
+> 🆕 **2026 全新界面版（TobaNext）**：针对 2026 年 12306 现行接口重写了网络层（动态查询路径、新版 `yp_info_new` 余票字段、扫码登录、下单链路），
+> 并使用全自绘控件重做了现代化界面（浅色 / 深色主题、高分屏适配、侧边导航）。项目位于 [`src/TobaNext`](src/TobaNext/README.md)，
+> 输出为 `订票助手2026.exe`，可独立运行，不依赖 DevComponents / BetterListView。详见 [src/TobaNext/README.md](src/TobaNext/README.md)。
+
 客户端支持 .NET 4.5 以上Framework，目前仅支持Windows平台，支持 Windows 7/8/10、2008/2012/2016 以及更新的系统。
 
 目前不支持也不打算支持MacOS平台以及手机平台。原因自然不用问，问就是没时间，而且至少目前不擅长手机APP开发和Mac平台开发。

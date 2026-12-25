@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7D2B4F1A-8C3E-4B67-9E51-2A6F0C9D4E11}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TobaNext</RootNamespace>
+    <AssemblyName>订票助手2026</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>TobaNext.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\TOBA\Resources\mainForm.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Core\AppPaths.cs" />
+    <Compile Include="Core\AppSettings.cs" />
+    <Compile Include="Core\AppLog.cs" />
+    <Compile Include="Core\HttpSession.cs" />
+    <Compile Include="Core\Models.cs" />
+    <Compile Include="Core\StationService.cs" />
+    <Compile Include="Core\TicketApi.cs" />
+    <Compile Include="Core\AuthApi.cs" />
+    <Compile Include="Core\OrderApi.cs" />
+    <Compile Include="Core\AppSession.cs" />
+    <Compile Include="UI\Ui.cs" />
+    <Compile Include="UI\Theme.cs" />
+    <Compile Include="UI\Controls\UiControls.cs" />
+    <Compile Include="UI\Controls\TicketListView.cs" />
+    <Compile Include="UI\Controls\StationPopup.cs" />
+    <Compile Include="UI\Controls\CalendarPopup.cs" />
+    <Compile Include="UI\Dialogs\LoginDialog.cs" />
+    <Compile Include="UI\Pages\QueryPage.cs" />
+    <Compile Include="UI\Pages\OrderPage.cs" />
+    <Compile Include="UI\Pages\PassengersPage.cs" />
+    <Compile Include="UI\Pages\SettingsPage.cs" />
+    <Compile Include="UI\Pages\AboutPage.cs" />
+    <Compile Include="UI\MainForm.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
